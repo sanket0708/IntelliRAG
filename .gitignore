@@ -34,7 +34,7 @@ chromadb/
 faiss_index/
 *.faiss
 *.pkl
-chroma-db/
+chroma-db
 
 # ==========================
 # Logs
@@ -67,4 +67,4 @@ pnpm-debug.log*
 # Misc
 # ==========================
 *.sqlite3
-*.db
+
