@@ -34,7 +34,7 @@ chromadb/
 faiss_index/
 *.faiss
 *.pkl
-chroma-db
+chroma-db/
 
 # ==========================
 # Logs
