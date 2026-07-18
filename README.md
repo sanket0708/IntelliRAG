@@ -16,7 +16,8 @@
 ### 🏠 Home Page
 
 <p align="center">
-  <img src="./screenshots/home.png" width="900" alt="Home Page">
+  <img width="1421" height="833" src="<img width="1095" height="929" alt="Screenshot 2026-07-18 at 02 20 10" src="https://github.com/user-attachments/assets/7c26f1a5-0e0b-4262-8134-2d176abf90d6" />
+" />
 </p>
 
 ### 💬 AI Chat
