@@ -1,6 +1,6 @@
 # 🚀 IntelliRAG
 
-> **An AI-powered Retrieval-Augmented Generation (RAG) application that answers questions from your PDF documents using semantic search and Large Language Models.**
+An AI-powered Retrieval-Augmented Generation (RAG) application that answers questions from your PDF documents using semantic search and Large Language Models.
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)
